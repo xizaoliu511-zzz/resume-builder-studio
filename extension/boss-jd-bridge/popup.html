@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <title>BOSS JD to 简历工具箱</title>
+  <style>
+    body { width: 280px; padding: 14px; font-family: system-ui, sans-serif; color: #1f2937; font-size: 13px; line-height: 1.6; }
+    h3 { margin: 0 0 8px; font-size: 14px; }
+    p { margin: 0 0 10px; }
+    a { color: #2563eb; }
+    .note { color: #6b7280; font-size: 12px; }
+    #send { width: 100%; padding: 9px 12px; border: 0; border-radius: 8px; background: #2563eb; color: #fff; font-size: 13px; cursor: pointer; margin-bottom: 8px; }
+    #send:hover { background: #1d4ed8; }
+    #status { min-height: 20px; color: #2563eb; font-size: 12px; margin-bottom: 8px; }
+  </style>
+</head>
+<body>
+  <h3>BOSS JD to 简历工具箱</h3>
+  <p>在 BOSS 岗位页打开本弹窗，点下方按钮即可把岗位描述送到求职工具箱。</p>
+  <button id="send" type="button">读取当前岗位并送到工具箱</button>
+  <div id="status"></div>
+  <p class="note">只读取页面可见文本，不访问站内接口、不读取登录信息。若按钮提示未找到描述，请手动复制 JD 粘贴到工具箱。</p>
+  <a href="http://localhost:5173/" target="_blank" rel="noopener noreferrer">打开简历编写器</a>
+  <script src="popup.js"></script>
+</body>
+</html>
