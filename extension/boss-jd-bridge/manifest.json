@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "BOSS JD to 简历工具箱",
+  "version": "1.2.0",
+  "description": "在 BOSS 直聘岗位页一键把岗位描述送到简历编写器求职工具箱。只读可见文本，不访问站内接口。",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.zhipin.com/*",
+        "https://m.zhipin.com/*"
+      ],
+      "js": ["extract-inpage.js", "content.js"],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "BOSS JD to 简历工具箱"
+  },
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": []
+}
